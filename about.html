@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Про сайт — EnglishStart</title>
+<meta name="description" content="Технічний опис сайту EnglishStart: технології, гейміфікація, реалізовані вимоги до навчального сайту." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<a class="skip-link" href="#main-content">Перейти до основного контенту</a>
+
+<header class="site-header">
+  <nav class="nav-bar" aria-label="Основна навігація">
+    <a class="logo" href="index.html">EnglishStart</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Головна</a></li>
+      <li><a href="lessons.html">Уроки</a></li>
+      <li><a href="vocabulary.html">Тренування</a></li>
+      <li><a href="tests.html">Тест</a></li>
+      <li><a href="forum.html">Листи читачів</a></li>
+      <li><a href="about.html">Про сайт</a></li>
+    </ul>
+    <span class="progress-strip" id="progressStrip"></span>
+    <button class="nav-toggle" aria-label="Відкрити меню" aria-expanded="false">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+  </nav>
+</header>
+
+<main id="main-content">
+  <div class="container">
+    <section>
+      <h1 class="section-title">Про сайт</h1>
+      <p class="section-lead">EnglishStart — навчальний сайт для самостійного вивчення англійської мови, виконаний як практична робота.</p>
+
+      <h2 class="section-title" style="font-size:1.25rem;">Реалізовані вимоги до навчального сайту</h2>
+      <ul class="checklist">
+        <li>
+          <span class="checklist-num">01</span>
+          <span><strong>Освітній контент</strong> — уроки, таблиці слів, приклади речень, два формати тренажера, тест.</span>
+        </li>
+        <li>
+          <span class="checklist-num">02</span>
+          <span><strong>Користувацька взаємодія</strong> — сторінка «Листи читачів» з формою для коментарів.</span>
+        </li>
+        <li>
+          <span class="checklist-num">03</span>
+          <span><strong>Доступність</strong> — сайт відкривається з комп'ютера, планшета та смартфона в будь-якому браузері.</span>
+        </li>
+        <li>
+          <span class="checklist-num">04</span>
+          <span><strong>Адаптивний дизайн</strong> — верстка перебудовується під ширину екрана, є мобільне меню.</span>
+        </li>
+        <li>
+          <span class="checklist-num">05</span>
+          <span><strong>Контроль прогресу та гейміфікація</strong> — бали досвіду, рівні, щоденний стрік і бейджі за досягнення зберігаються в браузері; тест видає сертифікат, гра на відповідність — статистику ходів і часу.</span>
+        </li>
+      </ul>
+
+      <h2 class="section-title" style="font-size:1.25rem; margin-top:40px;">Технології</h2>
+      <p>Сайт зроблено на чистому <strong>HTML5, CSS3 та JavaScript</strong> — без фреймворків і без сервера, тому його можна безкоштовно розмістити на <strong>GitHub Pages</strong>. Весь прогрес навчання (бали, стрік, вивчені слова, бейджі) та листи читачів зберігаються локально в браузері відвідувача (localStorage), а не на спільному сервері.</p>
+
+      <h2 class="section-title" style="font-size:1.25rem; margin-top:40px;">Дизайн</h2>
+      <p>Стиль поєднує строгу редакційну типографіку (великі заголовки шрифтом Bodoni Moda, тонкі лінійки, нумеровані списки — як у друкованому виданні) з функціональністю сучасного продукту: панель прогресу, вкладки, картки з даними та миттєвий відгук на кожну дію.</p>
+
+      <h2 class="section-title" style="font-size:1.25rem; margin-top:40px;">Примітка щодо контенту</h2>
+      <p>Частину текстових матеріалів (приклади речень, формулювання запитань тесту) підготовлено за допомогою інструментів штучного інтелекту, після чого перевірено та адаптовано для навчальної мети цього сайту.</p>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>EnglishStart — навчальний проєкт для практичної роботи. Розміщено на GitHub Pages.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/progress.js"></script>
+</body>
+</html>

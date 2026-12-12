@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Листи читачів — EnglishStart</title>
+<meta name="description" content="Залиште відгук або питання про навчання на сайті EnglishStart." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<a class="skip-link" href="#main-content">Перейти до основного контенту</a>
+
+<header class="site-header">
+  <nav class="nav-bar" aria-label="Основна навігація">
+    <a class="logo" href="index.html">EnglishStart</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Головна</a></li>
+      <li><a href="lessons.html">Уроки</a></li>
+      <li><a href="vocabulary.html">Тренування</a></li>
+      <li><a href="tests.html">Тест</a></li>
+      <li><a href="forum.html">Листи читачів</a></li>
+      <li><a href="about.html">Про сайт</a></li>
+    </ul>
+    <span class="progress-strip" id="progressStrip"></span>
+    <button class="nav-toggle" aria-label="Відкрити меню" aria-expanded="false">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+  </nav>
+</header>
+
+<main id="main-content">
+  <div class="container">
+    <section>
+      <h1 class="section-title">Листи читачів</h1>
+      <p class="section-lead">Залиште своє ім'я та повідомлення — враження від уроків чи запитання для інших учнів.</p>
+
+      <form class="feedback-form" id="feedbackForm">
+        <div>
+          <label for="nameInput">Ваше ім'я</label>
+          <input type="text" id="nameInput" name="name" maxlength="40" required />
+        </div>
+        <div>
+          <label for="messageInput">Повідомлення</label>
+          <textarea id="messageInput" name="message" maxlength="500" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-ink">Надіслати лист</button>
+        <p class="notice">Повідомлення зберігаються лише у вашому браузері (localStorage). Це демонстраційна дошка без спільного сервера — вона не показує листи інших відвідувачів сайту.</p>
+      </form>
+
+      <div class="comment-list" id="commentList" aria-live="polite">
+        <!-- filled in by js/forum.js -->
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>EnglishStart — навчальний проєкт для практичної роботи. Розміщено на GitHub Pages.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/progress.js"></script>
+<script src="js/forum.js"></script>
+</body>
+</html>

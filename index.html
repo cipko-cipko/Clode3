@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>EnglishStart — вивчай англійську онлайн</title>
+<meta name="description" content="Навчальний сайт для вивчення англійської мови: уроки, тренажер слів, гра на відповідність, тест і бали за прогрес." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<a class="skip-link" href="#main-content">Перейти до основного контенту</a>
+
+<header class="site-header">
+  <nav class="nav-bar" aria-label="Основна навігація">
+    <a class="logo" href="index.html">EnglishStart</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Головна</a></li>
+      <li><a href="lessons.html">Уроки</a></li>
+      <li><a href="vocabulary.html">Тренування</a></li>
+      <li><a href="tests.html">Тест</a></li>
+      <li><a href="forum.html">Листи читачів</a></li>
+      <li><a href="about.html">Про сайт</a></li>
+    </ul>
+    <span class="progress-strip" id="progressStrip"></span>
+    <button class="nav-toggle" aria-label="Відкрити меню" aria-expanded="false">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-reveal">
+      <p class="hero-kicker">Випуск перший</p>
+      <h1>Англійська, яку хочеться вивчати щодня</h1>
+      <p class="dek">Шість уроків, флеш-картки, гра на відповідність і підсумковий тест — з балами за прогрес і стрік за щоденну практику, рівень A1–A2.</p>
+      <div class="actions">
+        <a class="btn btn-ink" href="lessons.html">Почати навчання</a>
+        <a class="btn btn-outline-ink" href="vocabulary.html">Тренувати слова</a>
+      </div>
+    </div>
+    <div class="stat-panel hero-reveal">
+      <p class="stat-panel-label">Ваш прогрес у цьому браузері</p>
+      <div class="stat-grid">
+        <div class="stat-cell">
+          <span class="stat-value" id="heroXp">0</span>
+          <span class="stat-key">XP</span>
+        </div>
+        <div class="stat-cell">
+          <span class="stat-value" id="heroStreak">0</span>
+          <span class="stat-key">днів поспіль</span>
+        </div>
+        <div class="stat-cell">
+          <span class="stat-value" id="heroKnown">0</span>
+          <span class="stat-key">слів вивчено</span>
+        </div>
+        <div class="stat-cell">
+          <span class="stat-value" id="heroLevel">Новачок</span>
+          <span class="stat-key">рівень</span>
+        </div>
+      </div>
+      <a class="btn btn-ink" href="lessons.html" style="width:100%; text-align:center;">Продовжити навчання</a>
+    </div>
+  </div>
+</section>
+
+<main id="main-content">
+  <div class="container">
+
+    <section aria-labelledby="toc-title">
+      <h2 class="section-title" id="toc-title">Зміст</h2>
+      <p class="section-lead">Чотири розділи, кожен — своя вправа. Проходьте по черзі або в будь-якому порядку.</p>
+      <ol class="toc-list">
+        <li class="toc-row">
+          <span class="toc-num">01</span>
+          <div class="toc-text">
+            <h3>Уроки</h3>
+            <p>Шість базових тем: привітання, числа, кольори, сім'я, дієслово to be, Present Simple.</p>
+          </div>
+          <a class="toc-link" href="lessons.html">Читати</a>
+        </li>
+        <li class="toc-row">
+          <span class="toc-num">02</span>
+          <div class="toc-text">
+            <h3>Тренування слів</h3>
+            <p>Флеш-картки для запам'ятовування і гра на відповідність для перевірки — обидві рахують бали.</p>
+          </div>
+          <a class="toc-link" href="vocabulary.html">Тренувати</a>
+        </li>
+        <li class="toc-row">
+          <span class="toc-num">03</span>
+          <div class="toc-text">
+            <h3>Підсумковий тест</h3>
+            <p>10 запитань на основі уроків. 80% і вище — сертифікат рівня A1.</p>
+          </div>
+          <a class="toc-link" href="tests.html">Пройти</a>
+        </li>
+        <li class="toc-row">
+          <span class="toc-num">04</span>
+          <div class="toc-text">
+            <h3>Листи читачів</h3>
+            <p>Залиште враження від уроків або запитання для інших учнів.</p>
+          </div>
+          <a class="toc-link" href="forum.html">Написати</a>
+        </li>
+      </ol>
+    </section>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>EnglishStart — навчальний проєкт для практичної роботи. Розміщено на GitHub Pages.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/progress.js"></script>
+</body>
+</html>

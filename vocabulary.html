@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Тренування — EnglishStart</title>
+<meta name="description" content="Тренажер слів: флеш-картки з перекладом і прикладами, а також гра на відповідність пар." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<a class="skip-link" href="#main-content">Перейти до основного контенту</a>
+
+<header class="site-header">
+  <nav class="nav-bar" aria-label="Основна навігація">
+    <a class="logo" href="index.html">EnglishStart</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Головна</a></li>
+      <li><a href="lessons.html">Уроки</a></li>
+      <li><a href="vocabulary.html">Тренування</a></li>
+      <li><a href="tests.html">Тест</a></li>
+      <li><a href="forum.html">Листи читачів</a></li>
+      <li><a href="about.html">Про сайт</a></li>
+    </ul>
+    <span class="progress-strip" id="progressStrip"></span>
+    <button class="nav-toggle" aria-label="Відкрити меню" aria-expanded="false">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+  </nav>
+</header>
+
+<main id="main-content">
+  <div class="container">
+    <section>
+      <h1 class="section-title">Тренування слів</h1>
+      <p class="section-lead">Два формати: флеш-картки для запам'ятовування і гра на відповідність для перевірки. Обидва рахують бали досвіду.</p>
+
+      <div class="tab-row" role="tablist" aria-label="Режим тренування">
+        <button class="tab-btn is-active" id="tabFlash" role="tab" aria-selected="true" aria-controls="panelFlash" type="button">Флеш-картки</button>
+        <button class="tab-btn" id="tabMatch" role="tab" aria-selected="false" aria-controls="panelMatch" type="button">Гра на відповідність</button>
+      </div>
+
+      <div id="panelFlash" role="tabpanel" aria-labelledby="tabFlash">
+        <div class="trainer">
+          <div class="progress-bar-track" aria-hidden="true">
+            <div class="progress-bar-fill" id="progressFill"></div>
+          </div>
+          <p class="stat-line" id="statLine">Вивчено: 0 / 0</p>
+
+          <div class="flashcard" id="flashcard" tabindex="0" role="button" aria-label="Натисніть, щоб перевернути картку">
+            <div class="flashcard-inner">
+              <div class="flashcard-face front">
+                <span class="flashcard-sub">Слово</span>
+                <span class="flashcard-word" id="wordFront">...</span>
+                <span class="flashcard-hint">Натисніть, щоб перевернути</span>
+              </div>
+              <div class="flashcard-face back">
+                <span class="flashcard-sub">Переклад</span>
+                <span class="flashcard-word" id="wordBack">...</span>
+                <p class="example" id="wordExample"></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="trainer-controls">
+            <button id="prevBtn" type="button">Назад</button>
+            <button id="knowBtn" type="button" class="primary">Я знаю це слово</button>
+            <button id="nextBtn" type="button">Далі</button>
+            <button id="shuffleBtn" type="button">Перемішати</button>
+            <button id="resetBtn" type="button">Скинути прогрес</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="panelMatch" role="tabpanel" aria-labelledby="tabMatch" hidden>
+        <div class="match-game">
+          <div class="match-meta">
+            <span id="matchMoves">Ходів: 0</span>
+            <span id="matchTimer">Час: 0:00</span>
+            <button type="button" id="matchNewRound" class="btn btn-outline-ink">Нова гра</button>
+          </div>
+          <div class="match-grid" id="matchGrid">
+            <div class="match-col" id="matchColEn"></div>
+            <div class="match-col" id="matchColUa"></div>
+          </div>
+          <div class="match-complete" id="matchComplete" hidden>
+            <h3>Чудова робота!</h3>
+            <p id="matchCompleteStats"></p>
+            <button type="button" class="btn btn-ink" id="matchPlayAgain">Зіграти ще раз</button>
+          </div>
+        </div>
+      </div>
+
+      <p style="margin-top:32px; text-align:center;">
+        <a class="btn btn-outline-ink" href="tests.html">Наступний крок: тест</a>
+      </p>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>EnglishStart — навчальний проєкт для практичної роботи. Розміщено на GitHub Pages.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/progress.js"></script>
+<script src="js/words-data.js"></script>
+<script src="js/vocabulary.js"></script>
+<script src="js/match.js"></script>
+</body>
+</html>
